@@ -1,0 +1,9 @@
+.drawer > *:first-child {
+  width: 200px !important;
+}
+
+.drawer-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}

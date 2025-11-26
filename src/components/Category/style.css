@@ -1,0 +1,31 @@
+.caregories-container {
+  padding: 50px;
+}
+
+.caregories {
+  padding: 5px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.caregories-delete-btn {
+  color: #f44336 !important;
+}
+
+.caregories-wrapper {
+  padding: 30px 12px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.input-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.caregories-add-btn {
+  color: #81c784 !important;
+}

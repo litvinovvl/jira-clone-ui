@@ -1,0 +1,89 @@
+.cards-container {
+  padding: 50px;
+}
+
+.cards {
+  padding: 5px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cards-delete-btn {
+  color: #f44336 !important;
+}
+
+.cards-wrapper {
+  padding: 30px 12px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.card-input-container {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.card-input-container > * {
+  margin: 0 7px !important;
+}
+
+.card-select {
+  min-width: 130px;
+}
+
+.card-cost {
+  width: 100px;
+}
+
+.cards-add-btn,
+.cards-update-btn {
+  color: #81c784 !important;
+}
+
+.card-detail,
+.card-btns {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+.card-detail {
+  width: 100%;
+  margin-right: 15px;
+}
+
+.card-main,
+.card-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-main {
+  margin-bottom: 12px;
+}
+
+.card-meta {
+  color: #c2c2c2 !important;
+}
+
+.card-modal-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 15px;
+  row-gap: 15px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-cost-pos {
+  color: #3b9440;
+}
+
+.card-cost-neg {
+  color: #e63434;
+}

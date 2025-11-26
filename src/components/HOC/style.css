@@ -1,0 +1,7 @@
+.error-alert {
+  position: absolute !important;
+  top: 10px;
+  right: 0;
+  min-width: 400px;
+  z-index: 1200;
+}
